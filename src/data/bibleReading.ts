@@ -56,6 +56,11 @@ const readings : Reading[] = [
         progress: 14.3,
         lastRead: "2026-10-22"
     },
+    {
+        book: "John",
+        progress: 18.9,
+        lastRead: "2026-12-11"
+    },
   
 ]
 
