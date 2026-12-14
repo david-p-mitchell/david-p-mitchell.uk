@@ -95,7 +95,131 @@ export const quotes: Quote[] = [
         tags:["Prayer", "Intercession"]
     },
     {
-        id:13,
+      id:13,
+      text: "In the morning, prayer is a golden key—to open the heart for God's service; and in the evening, prayer is an iron lock—to guard the heart against sin.",
+      author: "William Secker",
+      source: "The Consistent Christian (1660)",
+      tags:["Prayer", "Intercession"]
+    },
+    {
+      id:14,
+      text: "It is a good rule never to look into the face of man in the morning till you have looked into the face of God.",
+      author: "Charles Spurgeon",
+      source: "Morning and Evening Songs",
+      tags:["Prayer", "Intercession"]
+    },
+    {
+      id:15,
+      text: "Sometimes we think we are too busy to pray. That also is a great mistake, for praying is a saving of time. … God can multiply our ability to make use of time. If we give the Lord his due, we shall have enough for all necessary purposes. In this matter seek first the kingdom of God and his righteousness, and all these things shall be added to you. Your other engagements will run smoothly if you do not forget your engagement with God.",
+      author: "Charles Spurgeon",
+      tags:["Prayer", "Time"]
+    },
+    {
+      id:16,
+      text: "\"Father, Father, into your hands I commit my spirit.\" That is a sweet way of living every day - committing everything to our Heavenly Father's hands, for those hands can do His child no unkindness.",
+      author: "Charles Spurgeon",
+      tags:["Prayer", "Spirit"]
+    },
+    {
+      id:17,
+      text: "How glorious is He that is the Beloved of our souls.",
+      author: "John Owen"
+    },
+    {
+      id:18,
+      text: "Great prayer is the preface of great mercy.",
+      author: "Charles Spurgeon",
+      source: "Prayer—The Forerunner of Mercy (1857)",
+      tags:["Prayer", "blessing"]
+    },
+    {
+      id:19,
+      text: "A fervent prayer will never find a cold reception with God.",
+      author: "William Gurnall",
+      tags:["Prayer"]
+    },
+    {
+      id:20,
+      text: "When our troubles are greatest, our recourse to God should be nearest. Christ in His agony prayed more earnestly. Thus He teaches us that prayer is the best...",
+      author: "Matthew Henry",
+      tags:["Prayer", "Suffering"]
+    },
+    {
+      id:21,
+      text: "The first fresh hour of every morning should be dedicated to the Lord, whose mercy gladdens it with golden light.",
+      author: "Charles Spurgeon",
+      tags:["Prayer"]
+    },
+    {
+      id:22,
+      text: "If you are not ready to pray, you are not ready to live.",
+      author: "Jeremiah Burroughs",
+      tags:["Prayer", "Living"]
+    },
+    {
+      id:23,
+      text: "He that runs from God in the morning will hardly find him at the close of the day.",
+      author: "John Bunyan",
+      source: "The Whole Works of John Bunyan",
+      tags:["Prayer", "Living"]
+    },
+    {
+      id:24,
+      text: "Always pray. Whether you feel like praying or not, still pray.",
+      author: "Charles Spurgeon",
+      tags:["Prayer"]
+    },
+    {
+      id:25,
+      text: "The power of prayer can never be overrated. If a man can but pray he can do anything.",
+      author: "Charles Spurgeon",
+      tags:["Prayer", "power"]
+    },
+    {
+      id:26,
+      text: "He that will not pray with all his heart, will soon pray with none at all. Faint prayers bring faint answers.",
+      author: "Richard Baxter",
+      source: "The Saints' Everlasting Rest",
+      tags:["Prayer"]
+    },
+    {
+      id:27,
+      text: "Pray for all the congregations that meet on this day in the fear of the Lord; that the dew of the Spirit may fall with the manna of the word; that some souls may be converted, and others strengthened.",
+      author: "Thomas Watson",
+      tags:["Prayer"]
+    },
+    {
+      id:28,
+      text: "In every condition, whether of poverty, or sickness, or obscurity, or slander, or doubt: your covenant God will welcome your prayer and answer it from His holy place.",
+      author: "Charles Spurgeon",
+      tags:["Prayer"]
+    },
+    {
+      id:30,
+      text: "A purified heart will unteach the tongue all filthy impure speeches, and will give it holy restraint...",
+      author: "Robert Leighton",
+      tags:["speech"]
+    },
+    {
+      id:31,
+      text: "If afflictions bring us closer to Jesus, to the Bible, and the prayer, they are, in truth, blessings.",
+      author: "J.C. Ryle",
+      tags:["afflictions", "bible", "prayer", "blessing"]
+    },
+    {
+      id:32,
+      text: "Let your cares drive you to God. I shall not mind if you have many of them if each one leads you to prayer. If every fret makes you lean more on the Beloved, it will be a benefit.",
+      author: "Charles Spurgeon",
+      tags:["afflictions", "prayer", "blessing"]
+    },
+    {
+      id:33,
+      text: "There are multitudes around you who are blinded by the god of this world. Pray for eyes to see them, hearts to love them, and zeal to reach them, for the fields are white for harvest.",
+      author: "Charles Spurgeon"
+    },
+
+    {
+        id:34,
         text: "Some people think God does not like to be troubled with our constent coming and asking. The way to trouble God is not to come at all.",
         author: "D.L. Moody",
         tags:["Prayer", "Intercession"]
