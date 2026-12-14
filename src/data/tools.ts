@@ -56,6 +56,12 @@ export const tools: Tool[] = [
     description: "A tool to help share sites, that help you share Jesus.",
     href: "/tools/qr-link",
     "icon": "🔗"
+  },
+  {
+    title: "Letter Wheel",
+    description: "A fun tool to help you explore the alphabet.",
+    href: "/tools/letterWheel",
+    "icon": "�"
   }
 
 ];

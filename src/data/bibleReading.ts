@@ -39,7 +39,29 @@ const readings : Reading[] = [
         book: "Psalms",
         progress: 2.4,
         lastRead: "2026-09-06"
-    }
+    },
+    {
+        book: "Titus",
+        progress: 34.8,
+        lastRead: "2026-10-13",
+
+    },
+    {
+        book: "Judges",
+        progress: 7.4,
+        lastRead: "2026-10-19"
+    },
+    {
+        book: "Lamentations",
+        progress: 14.3,
+        lastRead: "2026-10-22"
+    },
+    {
+        book: "John",
+        progress: 18.9,
+        lastRead: "2026-12-11"
+    },
+  
 ]
 
 export default readings
