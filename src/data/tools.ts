@@ -4,6 +4,7 @@ export interface Tool {
   href: string;
   icon: string;
   iconIsSVG?: boolean;
+  tag?: string;
 }
 
 export const tools: Tool[] = [
@@ -34,6 +35,7 @@ export const tools: Tool[] = [
         "A tool to help you create beautiful quote images for social media and other purposes.",
       href: "/tools/image-quote-generator",
       icon: "📸",
+      tag: "work in progress"
      },
   {
     title: "Sanctifying Sundays Tool",

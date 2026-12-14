@@ -69,6 +69,14 @@ export function useQuoteGraphicState() {
     bgMode.value === 'userUploadPhoto'
   )
 
+  const isExternalPhoto = computed(() =>
+    bgMode.value === 'photo'
+  )
+
+  const isUserPhoto = computed(() =>
+    bgMode.value === 'userUploadPhoto'
+  )
+
   const resetTextLayout = () => {
     fontSize.value = 22
     boxWidth.value = 85
@@ -115,6 +123,8 @@ export function useQuoteGraphicState() {
 
     computedRgbaBg,
     hasPhotoBackground,
+    isExternalPhoto,
+    isUserPhoto,
     resetTextLayout,
     loadRandomQuote,
     addQuoteSection

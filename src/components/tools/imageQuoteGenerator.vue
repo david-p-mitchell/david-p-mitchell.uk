@@ -144,7 +144,7 @@
           :type="photoFooterType"
           :show-credit="showCreditOnExport"
           :photo-author="photoAuthor"
-          :website-url="websiteUrl"
+          :website-url="isUserPhoto ? websiteUrl : ''"
           :insta-handle="instaHandle"
         />
           </div>
@@ -293,6 +293,8 @@ const {
 
   computedRgbaBg,
   hasPhotoBackground,
+  isExternalPhoto,
+  isUserPhoto,
 
   resetTextLayout,
   loadRandomQuote,

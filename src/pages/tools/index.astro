@@ -17,59 +17,70 @@ import { tools } from '../../data/tools.ts';
 
     <section class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
       {tools.map((tool) => (
-    <a
-      href={tool.href}
-      class="group block rounded-xl border border-slate-300 dark:border-gray-700
-             bg-white dark:bg-gray-800
-             p-6 shadow-sm
-             transition-all duration-300
-             hover:-translate-y-1
-             hover:shadow-xl
-             hover:border-blue-300
-             dark:hover:border-blue-500"
-    >
-      <div
-        class="flex items-center justify-center w-14 h-14 rounded-full
-               bg-blue-100 dark:bg-blue-900/50
-               mb-5 mx-auto
-               text-2xl"
-      >
-        {
-          tool.iconIsSVG ? (
-            <Fragment set:html={tool.icon} />
-          ) : (
-            <span>{tool.icon}</span>
-          )
-        }
-      </div>
+        <a
+          href={tool.href}
+          class="group relative block rounded-xl border border-slate-300 dark:border-gray-700
+                 bg-white dark:bg-gray-800
+                 p-6 shadow-sm
+                 transition-all duration-300
+                 hover:-translate-y-1
+                 hover:shadow-xl
+                 hover:border-blue-300
+                 dark:hover:border-blue-500"
+        >
+          {tool.tag && (
+            <span
+              class="absolute top-3 right-3 rounded-full px-2.5 py-0.5
+                     text-xs font-medium capitalize
+                     bg-amber-100 text-amber-800
+                     dark:bg-amber-900/50 dark:text-amber-200"
+            >
+              {tool.tag}
+            </span>
+          )}
 
-      <h2
-        class="text-xl font-semibold text-gray-900 dark:text-white
-               text-center mb-3
-               group-hover:text-blue-600
-               dark:group-hover:text-gold
-               transition"
-      >
-        {tool.title}
-      </h2>
+          <div
+            class="flex items-center justify-center w-14 h-14 rounded-full
+                   bg-blue-100 dark:bg-blue-900/50
+                   mb-5 mx-auto
+                   text-2xl"
+          >
+            {
+              tool.iconIsSVG ? (
+                <Fragment set:html={tool.icon} />
+              ) : (
+                <span>{tool.icon}</span>
+              )
+            }
+          </div>
 
-      <p
-        class="text-gray-600 dark:text-gray-300
-               text-center text-sm leading-relaxed"
-      >
-        {tool.description}
-      </p>
+          <h2
+            class="text-xl font-semibold text-gray-900 dark:text-white
+                   text-center mb-3
+                   group-hover:text-blue-600
+                   dark:group-hover:text-gold
+                   transition"
+          >
+            {tool.title}
+          </h2>
 
-      <div
-        class="mt-5 text-center text-sm font-medium
-               text-blue-600 dark:text-gold
-               opacity-0 group-hover:opacity-100
-               transition"
-      >
-        Open tool →
-      </div>
-    </a>
-  ))}
+          <p
+            class="text-gray-600 dark:text-gray-300
+                   text-center text-sm leading-relaxed"
+          >
+            {tool.description}
+          </p>
+
+          <div
+            class="mt-5 text-center text-sm font-medium
+                   text-blue-600 dark:text-gold
+                   opacity-0 group-hover:opacity-100
+                   transition"
+          >
+            Open tool →
+          </div>
+        </a>
+      ))}
     </section>
   </main>
 </BaseLayout>
